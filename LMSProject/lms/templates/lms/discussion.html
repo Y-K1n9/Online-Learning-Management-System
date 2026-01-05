@@ -1,0 +1,138 @@
+{% extends "lms/base.html" %}
+{% load static %}
+{% block content %}
+    <link rel="stylesheet" type="text/css" href="{% static 'discussion_forum.css' %}">
+    
+    <div class="forum-container">
+        <div class="forum-title-block">
+            <h2>Forum</h2>
+            <p>Join the discussion with fellow learners</p>
+        </div>
+        
+        <div class="discussion-bubble">
+            <div class="messages-container">
+                <!-- Messages from other users (left side) -->
+                <div class="message-wrapper left">
+                    <div class="message-content">
+                        <div class="message-header">
+                            <img src="https://ui-avatars.com/api/?name=Sarah+Johnson&background=random" alt="avatar" class="avatar">
+                            <span class="username">Sarah Johnson</span>
+                            <span class="timestamp">10:30 AM</span>
+                        </div>
+                        <div class="message-body">
+                            Hey everyone! I just finished the Python basics course. Does anyone have recommendations for intermediate level courses?
+                        </div>
+                    </div>
+                </div>
+
+                <div class="message-wrapper left">
+                    <div class="message-content">
+                        <div class="message-header">
+                            <img src="https://ui-avatars.com/api/?name=Mike+Chen&background=random" alt="avatar" class="avatar">
+                            <span class="username">Mike Chen</span>
+                            <span class="timestamp">10:35 AM</span>
+                        </div>
+                        <div class="message-body">
+                            I'd recommend the Data Structures course! It's really well structured and builds nicely on the basics.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Message from current user (right side) -->
+                <div class="message-wrapper right">
+                    <div class="message-content">
+                        <div class="message-header">
+                            <span class="timestamp">10:38 AM</span>
+                            <span class="username">You</span>
+                            <img src="https://ui-avatars.com/api/?name=You&background=5f788a" alt="avatar" class="avatar">
+                        </div>
+                        <div class="message-body">
+                            Thanks Mike! I was actually looking at that one. How long did it take you to complete?
+                        </div>
+                    </div>
+                </div>
+
+                <div class="message-wrapper left">
+                    <div class="message-content">
+                        <div class="message-header">
+                            <img src="https://ui-avatars.com/api/?name=Emma+Davis&background=random" alt="avatar" class="avatar">
+                            <span class="username">Emma Davis</span>
+                            <span class="timestamp">10:42 AM</span>
+                        </div>
+                        <div class="message-body">
+                            The Web Development course is also fantastic! I learned so much about Django and React.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="message-wrapper right">
+                    <div class="message-content">
+                        <div class="message-header">
+                            <span class="timestamp">10:45 AM</span>
+                            <span class="username">You</span>
+                            <img src="https://ui-avatars.com/api/?name=You&background=5f788a" alt="avatar" class="avatar">
+                        </div>
+                        <div class="message-body">
+                            That's great to hear! I'm particularly interested in Django. Did you find the projects challenging?
+                        </div>
+                    </div>
+                </div>
+
+                <div class="message-wrapper left">
+                    <div class="message-content">
+                        <div class="message-header">
+                            <img src="https://ui-avatars.com/api/?name=Alex+Martinez&background=random" alt="avatar" class="avatar">
+                            <span class="username">Alex Martinez</span>
+                            <span class="timestamp">10:50 AM</span>
+                        </div>
+                        <div class="message-body">
+                            The projects are challenging but doable! The instructors are very responsive in the forum too. 🚀
+                        </div>
+                    </div>
+                </div>
+
+                <div class="message-wrapper right">
+                    <div class="message-content">
+                        <div class="message-header">
+                            <span class="timestamp">10:52 AM</span>
+                            <span class="username">You</span>
+                            <img src="https://ui-avatars.com/api/?name=You&background=5f788a" alt="avatar" class="avatar">
+                        </div>
+                        <div class="message-body">
+                            Perfect! I'll enroll in both courses then. Thanks everyone for your help! 🎓
+                        </div>
+                    </div>
+                </div>
+
+                <div class="message-wrapper left">
+                    <div class="message-content">
+                        <div class="message-header">
+                            <img src="https://ui-avatars.com/api/?name=Sarah+Johnson&background=random" alt="avatar" class="avatar">
+                            <span class="username">Sarah Johnson</span>
+                            <span class="timestamp">10:55 AM</span>
+                        </div>
+                        <div class="message-body">
+                            Good luck with your learning journey! Feel free to ask questions anytime. 😊
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Message Input Box -->
+        <div class="message-input-box">
+            <form method = "POST" class="message-form" action="{% url 'lms-course-posts' course.id %}">
+                {% csrf_token %}
+                <div class="input-wrapper">
+                    
+                    <input type="text" name ="postText">
+                    
+                    <button type="submit" name="postButton" class="send-message-btn" >
+                        <i class="fas fa-paper-plane"></i> Send
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+{% endblock content %}

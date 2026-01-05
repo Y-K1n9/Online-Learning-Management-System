@@ -1,0 +1,58 @@
+{% extends "lms/base.html" %}
+{% load static %}
+{% block content %}
+<link rel="stylesheet" href="{% static 'courses.css' %}">
+
+</div> <!-- Close the col-md-8 from base.html -->
+</div> <!-- Close the row from base.html -->
+
+<div class="courses-page">
+    <div class="courses-header">
+        <h1>Explore Our Courses</h1>
+        <p>Choose from our wide range of programming courses to start your learning journey</p>
+    </div>
+
+    <div class="courses-container">
+
+        
+        {% for course in courses %}
+        <div class="course-bubble">
+            <!-- <div class="course-icon">
+                <i class="{{ course.icon }}"></i>
+            </div> -->
+            <h3>{{ course.name }}</h3>
+            <img src="{{ course.CourseIcon.url }}" alt="hmm">
+            <p>{{ course.about }}</p>
+
+            {% if user.is_authenticated %}
+                {% if course in enrolledCourses %}
+                <a class="btn btn-outline-info btn-lg" href="{% url 'lms-course-detail' course.id %}">Continue Learning</a>
+                <br>
+                    {% for pair in dictionary %}
+                        {% if pair.course__id == course.id %}
+                        <div class="progress-container">
+                            <div class="progress-bar" style="width: {{ pair.percentCompleted }}%;">
+                            </div>
+                        </div>
+                        {% endif %}
+                    {% endfor %}
+                {% else %}
+                <form method = "POST" action="{% url 'lms-course-enroll' course.pk %}">
+                    {% csrf_token %}
+                    <button type = "submit" class="btn btn-primary">Enroll</button>
+                </form>
+                {% endif %}
+            {% else %}
+                <a href="{% url 'login' %}" class="btn btn-primary">Login to Enroll</a>
+            {% endif %}
+            
+
+
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<div> <!-- Reopen for base.html structure -->
+<div class="col-md-8"> <!-- Reopen for base.html structure -->
+{% endblock content %}

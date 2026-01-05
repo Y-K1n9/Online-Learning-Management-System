@@ -1,0 +1,67 @@
+{% extends "lms/base.html" %}
+{% load static %}
+{% block content %}
+<link rel="stylesheet" type="text/css" href="{% static 'course_detail.css' %}">
+
+<div class="course-detail-container">
+    {% if topics %}
+    <!-- Left Sidebar with Lists -->
+    <div class="course-sidebar">
+        <!-- First List -->
+        <div class="list-section">
+            <h3 class="list-heading">Course Modules</h3>
+            <ul class="course-list">
+                {% for topic in topics %}
+                    <li class="list-item">
+                        <i class="fas fa-play-circle"></i>
+                        <a href="{% url 'lms-course-topic' course.id topic.id %}"><span>{{ topic.topicName }}</span></a>
+                    </li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <!-- Second List -->
+        <div class="list-section">
+            <h3 class="list-heading">Quizzes</h3>
+            <ul class="course-list">
+                {% for quiz in quizzes %}
+                <li class="list-item">
+                    <i class="fas fa-book"></i>
+                    <span>{{ quiz.title }}</span>
+                </li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <div class="course-main-content">
+        <!-- Title -->
+        <h1 class="content-title">{{ lesson.topicName }}</h1>
+
+        <!-- Video Container -->
+        <div class="video-container">
+            <iframe width="560" height="315"
+                src="{{ embed_video }}"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <!-- About Section -->
+        <div class="about-section">
+            <h3>About this Lesson</h3>
+            <p>
+            {{lesson.about}}
+            </p>
+            
+        </div>
+    </div>
+    {% else %}
+        <h3 class="list-heading">Course curriculum hasn't been updated yet, visit again shortly!</h3>
+        <p class="list-item"><a href = "{% url 'lms-courses' %}">Explore Courses</a></p>
+    {% endif %}
+</div>
+
+{% endblock content %}

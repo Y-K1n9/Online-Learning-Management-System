@@ -1,0 +1,210 @@
+/* Courses Page Styling */
+.courses-page {
+    padding: 40px 0;
+    min-height: 100vh;
+}
+
+.courses-header {
+    text-align: center;
+    margin-bottom: 60px;
+    padding-top: 20px;
+}
+
+.courses-header h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.courses-header p {
+    font-size: 1.3rem;
+    color: #7f8c8d;
+}
+
+/* Courses Container */
+.courses-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Course Bubble */
+.course-bubble {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 50px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.course-bubble:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.course-bubble::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.course-bubble:hover::before {
+    opacity: 1;
+}
+
+/* Course Icon */
+.course-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.course-icon i {
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+/* Course Icon Image */
+.course-bubble img {
+    max-width: 200px;
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Course Name */
+.course-bubble h3 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: white;
+}
+
+/* Course Description */
+.course-bubble p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Enroll Button */
+.course-bubble .btn {
+    background-color: white;
+    color: #667eea;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.course-bubble .btn:hover {
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Different gradient colors for variety - cycles through 6 colors */
+.course-bubble:nth-child(6n+1) {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.course-bubble:nth-child(6n+2) {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.course-bubble:nth-child(6n+3) {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.course-bubble:nth-child(6n+4) {
+    background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+}
+
+.course-bubble:nth-child(6n+5) {
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+.course-bubble:nth-child(6n) {
+    background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+}
+
+.progress-container {
+    /* width: 100%; Full width of the container */
+    width: 80%;
+    height: 15px; /* Height of the progress bar */
+    background-color: rgba(255, 255, 255, 0.2); /* Light gray background */
+    border-radius: 10px; /* Rounded corners */
+    margin: 20px auto 0px; /* Space above the progress bar */
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%; /* Full height of the container */
+    background-color: #4caf50; /* Green color for progress */
+    border-radius: 10px; /* Rounded corners */
+    transition: width 0.4s ease; /* Smooth transition */
+    text-align: center; /* Center text within the bar */
+    line-height: 15px; /* Align text vertically */
+    /* color: white;  */
+    font-size: 0; 
+    line-height: normal; 
+    /* Bold font */
+}
+
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .courses-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .courses-header h1 {
+        font-size: 2rem;
+    }
+
+    .courses-header p {
+        font-size: 1.1rem;
+    }
+
+    .courses-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .course-bubble {
+        padding: 30px 20px;
+    }
+
+    .course-icon {
+        font-size: 3rem;
+    }
+
+    .course-bubble h3 {
+        font-size: 1.5rem;
+    }
+}
+
+

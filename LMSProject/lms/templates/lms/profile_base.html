@@ -1,0 +1,46 @@
+{% extends "lms/base.html" %}
+{% load crispy_forms_tags %}
+{% load static %}
+{% block content %}
+ <link rel="stylesheet" type="text/css" href="{% static 'courses.css' %}">
+<link rel="stylesheet" href="{% static 'profile.css' %}">
+
+<div class="profile-container">
+    <!-- Sidebar -->
+    <div class="profile-sidebar">
+        <h3>Navigation</h3>
+        <ul class="sidebar-menu">
+            <li {% if request.resolver_match.url_name == 'profile' %}class="active"{% endif %}>
+                <a href="{% url 'profile' %}">
+                    <i class="fas fa-user"></i>
+                    <span>My Profile</span>
+                </a>
+            </li>
+            <li {% if request.resolver_match.url_name == 'lms-my-courses' %}class="active"{% endif %}>
+                <a href="{% url 'lms-my-courses' %}">
+                    <i class="fas fa-book"></i>
+                    <span>My Courses</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fas fa-comments"></i>
+                    <span>Discussion Forum</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fas fa-comment-dots"></i>
+                    <span>Feedback</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+    <!-- Main Content -->
+    <div class="profile-main-content">
+    {% block body %}
+        
+    {% endblock body %}
+    </div>
+</div>
+{% endblock content %}

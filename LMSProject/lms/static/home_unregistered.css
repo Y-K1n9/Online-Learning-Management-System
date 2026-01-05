@@ -1,0 +1,270 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    margin-left: calc(-50vw + 50%);
+    margin-top: -56px;
+    overflow: hidden;
+}
+
+.hero-section img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 10;
+}
+
+.hero-content h2 {
+    color: #ffffff;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero-content .btn {
+    margin-top: 20px;
+}
+
+/* Testimonials Section */
+.testimonials-section {
+    padding: 60px 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    margin-left: calc(-50vw + 50%);
+    width: 100vw;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.testimonials-section h2 {
+    text-align: center;
+    color: white;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+.testimonial-card {
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-card .card-body {
+    padding: 30px;
+}
+
+.testimonial-rating {
+    margin-bottom: 15px;
+}
+
+.testimonial-rating .text-warning {
+    font-size: 1.2rem;
+}
+
+.testimonial-card .card-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.testimonial-card hr {
+    margin: 20px 0;
+}
+
+.testimonial-card strong {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.testimonial-card .text-muted {
+    font-size: 0.9rem;
+}
+
+/* Statistics Section */
+.stats-section {
+    padding: 60px 0;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    margin-left: calc(-50vw + 50%);
+    width: 100vw;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.stat-item {
+    text-align: center;
+    padding: 20px;
+}
+
+.stat-item h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.stat-item h4 {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+/* About Platform Section */
+.about-platform-section {
+    padding: 60px 0;
+    background: #f8f9fa;
+    margin-left: calc(-50vw + 50%);
+    width: 100vw;
+}
+
+.about-platform-section h2 {
+    margin-bottom: 30px;
+    color: #667eea;
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+
+.about-platform-section .lead {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.about-platform-section p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.about-platform-section img {
+    max-height: 400px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Vision Section */
+.vision-section {
+    padding: 60px 0;
+    background: #474cae;
+    margin-left: calc(-50vw + 50%);
+    width: 100vw;
+}
+
+.vision-section h2 {
+    margin-bottom: 30px;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+
+.vision-section .lead,
+.vision-section p {
+    color: #ffffff;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.vision-section .lead {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.vision-section img {
+    max-height: 400px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Footer Section */
+.footer-section {
+    padding: 60px 0;
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    margin-left: calc(-50vw + 50%);
+    width: 100vw;
+    color: white;
+}
+
+.footer-section h4 {
+    margin-bottom: 20px;
+    color: #f093fb;
+    font-size: 1.5rem;
+}
+
+.footer-section p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.footer-section a {
+    color: #f093fb;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    text-decoration: underline;
+}
+
+.footer-section .social-icons {
+    margin-top: 20px;
+}
+
+.footer-section .social-icons h5 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.footer-section .social-icons a {
+    color: white;
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-section .social-icons a:hover {
+    color: #f093fb;
+}
+
+/* Utility Classes */
+.section-spacing {
+    margin-bottom: 0;
+}
+
+.shadow-lg {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .testimonials-section h2,
+    .about-platform-section h2,
+    .vision-section h2 {
+        font-size: 2rem;
+    }
+
+    .stat-item h1 {
+        font-size: 3rem;
+    }
+
+    .stat-item h4 {
+        font-size: 1.2rem;
+    }
+}

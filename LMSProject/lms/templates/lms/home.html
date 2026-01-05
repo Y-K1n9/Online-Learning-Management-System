@@ -1,0 +1,161 @@
+{% extends "lms/base.html" %}
+{% load static %}
+{% block content %}
+<link rel="stylesheet" href="{% static 'home_unregistered.css' %}">
+</div>
+</div>
+</main>
+
+<!-- Hero Section -->
+<div class="hero-section">
+  <img src="{% static 'img_home1.jpg' %}" alt="E-learning image">
+  <div class="hero-content">
+    <h2>Welcome to the DJ-Learning Hub</h2>
+    <h2>A platform to kindle your passion for knowledge</h2>
+    <a class="btn btn-outline-info btn-lg" href="{% url 'lms-courses' %}">Explore Courses</a>
+  </div>
+</div>
+
+<!-- Testimonials Section -->
+<div class="testimonials-section">
+  <div class="container">
+    <h2>What Our Students Say</h2>
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="card testimonial-card shadow-lg">
+          <div class="card-body">
+            <div class="testimonial-rating">
+              <span class="text-warning">★★★★★</span>
+            </div>
+            <p class="card-text">"DJ-Learning Hub has completely transformed my career! The courses are well-structured and the instructors are incredibly knowledgeable. Highly recommend!"</p>
+            <hr>
+            <p class="mb-0"><strong>Saurabh Jain</strong></p>
+            <small class="text-muted">Freelancer</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card testimonial-card shadow-lg">
+          <div class="card-body">
+            <div class="testimonial-rating">
+              <span class="text-warning">★★★★⯪</span>
+            </div>
+            <p class="card-text">"I've tried many online learning platforms, but this one stands out. The quality of content and the supportive community make learning enjoyable and effective."</p>
+            <hr>
+            <p class="mb-0"><strong>Dinesh</strong></p>
+            <small class="text-muted">High-School Student</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card testimonial-card shadow-lg">
+          <div class="card-body">
+            <div class="testimonial-rating">
+              <span class="text-warning">★★★★</span>
+            </div>
+            <p class="card-text">"Amazing experience! The courses are practical and up-to-date. I was able to apply what I learned immediately in the course. Worth every minute!"</p>
+            <hr>
+            <p class="mb-0"><strong>Aviral Sharma</strong></p>
+            <small class="text-muted">High-School Student</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Statistics Section -->
+<div class="stats-section">
+  <div class="container">
+    <div class="row text-center text-white">
+      <div class="col-md-4 mb-4">
+        <div class="stat-item">
+          <h1 class="display-3 font-weight-bold mb-2">50+</h1>
+          <h4>Expert Teachers</h4>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="stat-item">
+          <h1 class="display-3 font-weight-bold mb-2">500+</h1>
+          <h4>Students Enrolled</h4>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="stat-item">
+          <h1 class="display-3 font-weight-bold mb-2">20+</h1>
+          <h4>Courses Available</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- About Platform Section -->
+<div class="about-platform-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-4">
+        <img src="{% static 'img_home2.jpg' %}" class="img-fluid shadow-lg" alt="Learning platform">
+      </div>
+      <div class="col-md-6">
+        <h2>Built for Modern Learning</h2>
+        <p class="lead">By integrating adaptive technology that shapes the curriculum around a student's unique progress, we transform the solitary experience of digital study into a dynamic, personalized journey.</p>
+        <p>We provide comprehensive courses taught by industry experts, flexible learning schedules, and a supportive community to help you achieve your goals.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Our Vision Section -->
+<div class="vision-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-4">
+        <img src="{% static 'img_home3.jpg' %}" class="img-fluid shadow-lg" alt="Our Vision">
+      </div>
+      <div class="col-md-6">
+        <h2>Our Vision</h2>
+        <p class="lead">We envision a future where education adapts to the learner - not the other way around. By integrating adaptive technology that responds to each student's unique pace, strengths, and progress, we transform digital learning from a solitary task into a dynamic, personalized journey.</p>
+        <p>Our goal is to empower learners with more than just information. We aim to build confidence, curiosity, and capability through thoughtfully designed curricula that evolve alongside the student.</p>
+        <div class="text-center mt-4">
+          <a class="btn btn-outline-light btn-lg" href="{% url 'lms-register' %}">Join Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer Section -->
+<footer class="footer-section">
+  <div class="container">
+    <div class="row">
+      <!-- About Us Section -->
+      <div class="col-md-6 mb-4">
+        <h4>About Us</h4>
+        <p>Welcome to DJ-Learning Hub, your trusted online learning platform dedicated to providing quality education and fostering a community of passionate learners. At DJ-Learning Hub, we believe in empowering individuals through accessible and innovative learning experiences. Our platform is designed to provide an engaging, accessible and personalized learning experience that helps you to build skills and knowledge at your own pace. Whether you're a student, professional or lifelong learner, DJ-Learning Hub offers courses across a variety of disciplines of tech, enabling you to explore new subjects, upskill your career, or pursue your passions.</p>
+      </div>
+
+      <!-- Contact Us Section -->
+      <div class="col-md-6 mb-4">
+        <h4>Contact Us</h4>
+        <p><strong>Address:</strong><br>123 Learning Street, Education City<br>New Delhi, India - 110001</p>
+        <p><strong>Phone:</strong><br>+91 98765 43210</p>
+        <p><strong>Email:</strong><br><a href="mailto:info@djlearninghub.com">info@djlearninghub.com</a></p>
+        <p><strong>Join Our Team:</strong><br><a href="mailto:careers@djlearninghub.com">careers@djlearninghub.com</a></p>
+
+        <!-- Social Media Links -->
+        <div class="social-icons">
+          <h5><strong>Follow Us</strong></h5>
+          <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<main role="main" class="container">
+  <div>
+    <div class="col-md-8">
+{% endblock content %}

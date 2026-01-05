@@ -1,0 +1,29 @@
+{% extends "lms/profile_base.html" %}
+{% load crispy_forms_tags %}
+{% load static %}
+{% block body %}
+        <div class="profile-header">
+            <!-- django uses model name in lowercase for reverse relations in default, not the class name there is a forward relation: Profile -> user and for accessing the profile corresponding to the user you have to use a backward relation, that one will use as user.<model_name_in_lowercase> or user.profile and not user.Profile -->
+            <img class="profile-image" src="{{ user.profile.image.url }}">
+            <div class="profile-info-header">
+                <h2>{{ user.username }}</h2>
+                <p class="email-text"><i class="fas fa-envelope"></i>{{ user.email }}</p>
+            </div>
+        </div>
+
+        <div class="profile-form-section">
+            <h3 class="section-title">Profile Info</h3>
+            <form method="POST" enctype="multipart/form-data">
+                {% csrf_token %}
+                <fieldset class="form-group">
+                    {{ u_form|crispy }}
+                    {{ p_form|crispy }}
+                </fieldset>
+                <div class="form-group">
+                    <button class="btn btn-violet" type="submit">
+                        <i class="fas fa-save"></i> Update Profile
+                    </button>
+                </div>
+            </form>
+        </div>
+{% endblock body %}

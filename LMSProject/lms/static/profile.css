@@ -1,0 +1,432 @@
+/* Profile Page Styling with Violet Theme */
+
+.profile-container {
+    display: flex;
+    gap: 30px;
+    padding: 20px 0;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+
+
+/* Sidebar Styling */
+.profile-sidebar {
+    min-width: 250px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px;
+    padding: 30px 20px;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+    height: fit-content;
+    position: sticky;
+    top: 80px;
+}
+
+.profile-sidebar h3 {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: bold;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 15px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    margin-bottom: 15px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.sidebar-menu li a {
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.sidebar-menu li a i {
+    margin-right: 15px;
+    font-size: 1.3rem;
+    min-width: 25px;
+    text-align: center;
+}
+
+.sidebar-menu li a span {
+    flex: 1;
+}
+
+.sidebar-menu li:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateX(5px);
+}
+
+.sidebar-menu li.active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-menu li.active::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 70%;
+    background-color: white;
+    border-radius: 0 5px 5px 0;
+}
+
+/* Main Content Area */
+.profile-main-content {
+    flex: 1;
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Profile Header */
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 30px;
+    border-bottom: 3px solid #667eea;
+    margin-bottom: 40px;
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #667eea;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.profile-info-header h2 {
+    color: #2c3e50;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+
+
+.email-text {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.email-text i {
+    color: #667eea;
+    margin-right: 10px;
+}
+
+/* Form Section */
+.profile-form-section {
+    margin-top: 30px;
+}
+
+.section-title {
+    color: #667eea;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid rgba(102, 126, 234, 0.2);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    color: #2c3e50;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+    outline: none;
+}
+
+/* Violet Button */
+.btn-violet {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-violet:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+    color: white;
+}
+
+.btn-violet i {
+    margin-right: 8px;
+}
+
+/* Crispy Forms Styling Override */
+.crispy-forms-container {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* File Input Styling */
+input[type="file"] {
+    border: 2px dashed #667eea;
+    padding: 15px;
+    border-radius: 8px;
+    background: rgba(102, 126, 234, 0.05);
+}
+
+.profile-image-square-wrapper {
+    width: 110px;
+    height: 110px;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #f8f9fa;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.profile-image-square-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* My Courses List Styling */
+.courses-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.course-item {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px;
+    padding: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+    position: relative;
+}
+
+.course-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(102, 126, 234, 0.4);
+}
+
+.course-image-wrapper {
+    width: 80px;
+    height: 80px;
+    border-radius: 4px;
+    overflow: hidden;
+    flex-shrink: 0;
+    box-shadow: none;
+}
+
+.course-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.course-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.course-name {
+    color: white;
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin: 0;
+    padding-right: 200px;
+    line-height: 1.2;
+}
+
+.progress-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.progress-container {
+    width: 100%;
+    height: 15px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 18px;
+}
+
+.progress-bar-wrapper {
+    width: 100%;
+    height: 10px;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #4caf50;
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+.progress-text {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.course-actions {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+}
+
+.btn-continue {
+    background: white;
+    color: #667eea;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    white-space: nowrap;
+    display: inline-block;
+}
+
+.btn-continue:hover {
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    color: #667eea;
+}
+
+.btn-continue i {
+    margin-right: 8px;
+}
+
+.no-courses-text {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .profile-container {
+        flex-direction: column;
+    }
+
+    .profile-sidebar {
+        position: relative;
+        top: 0;
+        width: 100%;
+        min-width: auto;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-info-header {
+        text-align: center;
+    }
+    
+    .course-item {
+        padding: 25px;
+    }
+    
+    .course-name {
+        padding-right: 0;
+        margin-bottom: 50px;
+    }
+    
+    .course-actions {
+        position: static;
+        margin-top: 15px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .profile-main-content {
+        padding: 20px;
+    }
+
+    .profile-image {
+        width: 100px;
+        height: 100px;
+    }
+
+    .profile-info-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .sidebar-menu li a {
+        font-size: 1rem;
+        padding: 12px 15px;
+    }
+    
+    .course-image-wrapper {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .course-name {
+        font-size: 1.3rem;
+    }
+    
+    .btn-continue {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}

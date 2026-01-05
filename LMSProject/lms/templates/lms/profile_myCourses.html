@@ -1,0 +1,43 @@
+{% extends "lms/profile_base.html" %}
+{% load crispy_forms_tags %}
+{% load static %}
+{% block body %}
+
+        <div class="profile-header">
+            <!-- django uses model name in lowercase for reverse relations in default, not the class name there is a forward relation: Profile -> user and for accessing the profile corresponding to the user you have to use a backward relation, that one will use as user.<model_name_in_lowercase> or user.profile and not user.Profile -->
+            <img class="profile-image" src="{{ user.profile.image.url }}">
+            <div class="profile-info-header">
+                <h2>{{ user.username }}</h2>
+                <p class="email-text"><i class="fas fa-envelope"></i>{{ user.email }}</p>
+            </div>
+        </div>
+
+        <div class="profile-form-section">
+            <h3 class="section-title">My Courses</h3>
+            {% if enrollments %}
+                <div class="courses-list">
+                    {% for enrollment in enrollments %}
+                        <div class="course-item">
+                            <div class="course-details">
+                                <h4 class="course-name">{{ enrollment.course.name }}</h4>
+                                <div class="progress-container">
+                                    <div class="progress-bar" style="width: {{ enrollment.percentCompleted }}%;">
+                                    </div>
+                                </div>
+                                <div class="course-actions">
+                                    <a href="{% url 'lms-course-detail' enrollment.course.id %}" class="btn-continue">
+                                        Continue Learning
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% else %}
+                <p class="no-courses-text">You are not enrolled in any courses yet.</p>
+                <a href="{% url 'lms-courses' %}" class="btn-violet">
+                    <i class="fas fa-search"></i> Browse Courses
+                </a>
+            {% endif %}
+        </div>
+{% endblock body %}
