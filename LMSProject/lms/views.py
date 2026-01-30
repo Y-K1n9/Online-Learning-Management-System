@@ -78,11 +78,14 @@ def yt_embed_url(url) ->str:
         trailing_part = url.split('v=')[-1]
         ans = trailing_part.split('&')[0]
         return f"https://www.youtube.com/embed/{ans}"
+    
+    # <iframe width="1521" height="561" src="https://www.youtube.com/embed/J7gPUP0aRug" title="4-bit Adder and Subtractor Circuit Explained" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     elif "youtu.be/" in url:
         ans = url.split('/')[-1]
         return f"https://www.youtube.com/embed/{ans}"
     # if it's already an embed link(youtube.com/watch?v= not present or url not shortened) it returns url
     return url
+# <iframe width="1521" height="561" src="https://www.youtube.com/embed/a7dfSBrTZtE" title="For, While and do-while loops in C++ | C++ Tutorials for Beginners #10" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 def lesson_detail(request, course_id, topic_id):
     course = Course.objects.get(pk = course_id)
     topics = course.topic_set.all()

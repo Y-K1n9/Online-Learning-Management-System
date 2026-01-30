@@ -7,6 +7,7 @@ from pprint import pprint
 import random
 
 def run():
-    obj = topic.objects.filter(id = 8)[0]
-    obj.topicNum = 8
+    obj = topic.objects.filter(id = 2)[0]
+    obj.video = "https://www.youtube.com/embed/ih-oUmhgirs"
     obj.save()
+    print(obj)

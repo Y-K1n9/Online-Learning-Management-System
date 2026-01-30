@@ -41,13 +41,21 @@
 
         <!-- Video Container -->
         <div class="video-container">
-            <iframe width="560" height="315"
+            <iframe width="521" height="361" src="{{ embed_video }}" title="Video_Frame" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <!-- 
+            Old code:
+                <iframe width="560" height="315"
                 src="{{ embed_video }}"
                 frameborder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowfullscreen>
-            </iframe>
+                </iframe>
+                + "; web-share" in allow
+                + referrerpolicy="strict-origin-when-cross-origin"
+                + title="Video_Frame"
+            -->
         </div>
+        
 
         <!-- About Section -->
         <div class="about-section">
